@@ -13,6 +13,7 @@ create table if not exists vehicles (
   claim_number text,
   entry_date date,
   exit_date date,
+    planned_exit_date date,
   status text not null default 'En attente',
   created_at timestamptz not null default now()
 );
@@ -44,3 +45,4 @@ alter table vehicle_conditions enable row level security;
 create policy "authenticated vehicles" on vehicles for all to authenticated using (true) with check (true);
 create policy "authenticated repair_tasks" on repair_tasks for all to authenticated using (true) with check (true);
 create policy "authenticated vehicle_conditions" on vehicle_conditions for all to authenticated using (true) with check (true);
+alter table vehicles add column if not exists planned_exit_date date;
