@@ -474,3 +474,59 @@ button {
     grid-template-columns: 1fr;
   }
 }
+/* Rétablir les menus des pages hors tableau de bord */
+.shell:not(.dashboard-shell) {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+}
+
+.shell:not(.dashboard-shell) > .sidebar {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  width: auto;
+  min-height: 100vh;
+  transform: none;
+  transition: none;
+  box-shadow: none;
+}
+
+.shell:not(.dashboard-shell) .sidebar .logo {
+  width: 180px;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto 18px;
+}
+
+.shell:not(.dashboard-shell) .sidebar nav {
+  display: grid;
+  gap: 8px;
+}
+
+.shell:not(.dashboard-shell) .sidebar nav a {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 9px;
+  color: #e7e7e7;
+}
+
+.shell:not(.dashboard-shell) .sidebar nav a:hover {
+  color: #ffffff;
+  background: var(--red);
+}
+
+@media (max-width: 900px) {
+  .shell:not(.dashboard-shell) {
+    grid-template-columns: 210px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .shell:not(.dashboard-shell) {
+    grid-template-columns: 1fr;
+  }
+
+  .shell:not(.dashboard-shell) > .sidebar {
+    min-height: auto;
+  }
+}
