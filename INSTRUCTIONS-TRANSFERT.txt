@@ -1,0 +1,10 @@
+TRANSFERT REDLINE ATELIER VERS VERCEL
+
+Ce paquet contient les fichiers de l’interface et la migration Supabase.
+
+1) Depuis votre Mac, téléchargez puis décompressez ce ZIP.
+2) Ajoutez les fichiers et dossiers en conservant exactement leur chemin dans le dépôt GitHub redlinecarrosserie/redline-app (à la racine). Les fichiers existants de mêmes chemins doivent être remplacés.
+3) Vérifiez les fichiers ajoutés/modifiés puis validez le commit sur la branche main. Vercel déploiera ensuite automatiquement si le projet est bien relié à cette branche.
+4) Avant d’ouvrir l’interface sur les tablettes, ouvrez Supabase > SQL Editor et exécutez une seule fois le contenu de supabase/redline-complete-transfer.sql.
+
+Important : le ZIP ne contient aucune clé secrète. Les variables NEXT_PUBLIC_SUPABASE_URL et NEXT_PUBLIC_SUPABASE_ANON_KEY doivent déjà être configurées dans Vercel. Ne remplacez pas le schéma Supabase existant par celui du paquet : exécutez seulement la migration redline-complete-transfer.sql.
