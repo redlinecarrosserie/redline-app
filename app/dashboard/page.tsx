@@ -43,7 +43,7 @@ export default function Dashboard() {
   }
 
   return (
-    <div className="shell">
+    <div className="shell dashboard-shell">
       <button
         type="button"
         className={`sidebar-backdrop ${menuOpen ? 'is-visible' : ''}`}
